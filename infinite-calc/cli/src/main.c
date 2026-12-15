@@ -43,7 +43,7 @@ int main(int argc, char **argv)
     }
     expr = join_args(argc, argv);
     result = bignum_evaluate(expr);
-    free(expr);
+    free(expr)
     if (result == NULL) {
         printf("Error: invalid expression or division by zero\n");
         return EXIT_ERROR;
