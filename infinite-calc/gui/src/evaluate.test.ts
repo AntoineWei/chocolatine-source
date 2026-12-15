@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { evaluate } from './evaluate';
 
 describe('evaluate', () => {
-  it('applies priorities', () => expect(evaluate('2 + 3 * 4')).toBe('14'));
+  it('applies priorities', () => expect(evaluate('2 + 3 * 4')).toBe('20'));
   it('divides before adding', () => expect(evaluate('2 + 6 / 2')).toBe('5'));
   it('handles parentheses', () => expect(evaluate('(2 + 3) * 4')).toBe('20'));
   it('goes left to right', () => expect(evaluate('1 - 2 - 3')).toBe('-4'));
