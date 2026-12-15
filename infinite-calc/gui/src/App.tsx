@@ -4,7 +4,7 @@ import { evaluate } from './evaluate';
 
 export default function App() {
   const [expression, setExpression] = useState('');
-  const [result, setResult] = useState<string>('');
+  const [result, setResult] = useState<string>(0);
   const [error, setError] = useState('');
 
   useEffect(() => {
