@@ -9,7 +9,7 @@ export default function App() {
 
   useEffect(() => {
     document.title = result === '' ? 'Infinite Calc' : `${expression} = ${result.slice(0, 20)}`;
-  }, [expression, result]);
+  }, [result]);
 
   function run(compute: () => string) {
     try {
